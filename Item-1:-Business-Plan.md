@@ -48,6 +48,9 @@ Amir Mohammad:
 
 Anas Ali Shaikh:
             Anas Ali Shaikh is currently a student at California State University East Bay pursuing a degree of BS in Computer Science. He has learned programming in several different languages such as C++, python, mips, etc and can deal with most complex programs and improve them. He is motivated to keep getting better, learn and grow. 
+
+![Picture3](https://user-images.githubusercontent.com/78567580/115966965-658f0700-a549-11eb-9c48-c1095b9ecc12.png)
+
  
 
 Sandeep Singh Brar:
