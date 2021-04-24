@@ -33,16 +33,17 @@ For the future of this business as it grows we would like to contribute with oth
 D. Teams 
 
 Jairo Hernandez:
-	Jairo Hernandez is working on his computer science degree at California State university of East Bay. He has a set mind on how to manage tasks before the time is up and the ability to work with electrical welding. 
+	Jairo Hernandez is working on his computer science degree at California State university of East Bay. He has a set mind on how to manage tasks before the time is up and the ability to work with electrical welding.
+
+![Picture1](https://user-images.githubusercontent.com/78567580/115966886-0b8e4180-a549-11eb-8ead-871b54c4d63f.png)
  
-	
+ 
 Amir Mohammad: 
 	Amir Mohammad is working towards earning his computer science bachelor’s degree at CSU East Bay. He has three certificates for A+, networking, and one for computer security. He has two associate degrees, one for computer programming and another for liberal arts. 
  
 
 Anas Ali Shaikh:
             Anas Ali Shaikh is currently a student at California State University East Bay pursuing a degree of BS in Computer Science. He has learned programming in several different languages such as C++, python, mips, etc and can deal with most complex programs and improve them. He is motivated to keep getting better, learn and grow. 
-![](https://drive.google.com/file/d/1DBn-u-UBmZubV1kQjV7vKklrXKbR__OI/view?usp=sharing)
  
 
 Sandeep Singh Brar:
