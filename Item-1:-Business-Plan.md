@@ -1,8 +1,8 @@
-A. Company Name is Aibots.
+**A.** Company Name is **Aibots.**
 
 --------------------------------------------------------------------------------------------------------------------------
 
-B. Long term vision make time easily for transportation for anything 
+**B.** Long term vision make time easily for transportation for anything 
 
 1.	The goal is to make an eco friendly and powerful A.I. drone that's able to auto pilot for any situation that arises and help people during these times to combat challenges faced by many that have affected their lives.
 
@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=qYAnz1PwpRA&feature=youtu.be
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-C. External opportunities that exist (Jairo Hernandez)
+**C.** External opportunities that exist (Jairo Hernandez)
 
 One thing to keep in mind with our drone is that it just doesn't make people's lives easier but makes them to be more convenient and faster. This is because by being able to have a drone in the fast food industries for example burger king, Mcdonalds, Olive Garden ect. And  not just food industries it would benefit other delivery industries or even everyday stores that we use.
 Funders
@@ -30,33 +30,38 @@ For the future of this business as it grows we would like to contribute with oth
 
 -------------------------------------------------------------------------------------------------------------------
 
-D. Teams 
+**D.** Teams 
 
-Jairo Hernandez:
-	Jairo Hernandez is working on his computer science degree at California State university of East Bay. He has a set mind on how to manage tasks before the time is up and the ability to work with electrical welding.
+**Jairo Hernandez:**
+
+Jairo Hernandez is working on his computer science degree at California State university of East Bay. He has a set mind on how to manage tasks before the time is up and the ability to work with electrical welding.
 
 ![Picture1](https://user-images.githubusercontent.com/78567580/115966886-0b8e4180-a549-11eb-8ead-871b54c4d63f.png)
 
+ -----------------
  
- 
-Amir Mohammad: 
-	Amir Mohammad is working towards earning his computer science bachelor’s degree at CSU East Bay. He has three certificates for A+, networking, and one for computer security. He has two associate degrees, one for computer programming and another for liberal arts. 
+**Amir Mohammad:** 
+
+Amir Mohammad is working towards earning his computer science bachelor’s degree at CSU East Bay. He has three certificates for A+, networking, and one for computer security. He has two associate degrees, one for computer programming and another for liberal arts. 
 
 ![Picture2](https://user-images.githubusercontent.com/78567580/115966925-38daef80-a549-11eb-9f49-c3a897458b52.png)
 
- 
+------------------------------------------------ 
 
-Anas Ali Shaikh:
-            Anas Ali Shaikh is currently a student at California State University East Bay pursuing a degree of BS in Computer Science. He has learned programming in several different languages such as C++, python, mips, etc and can deal with most complex programs and improve them. He is motivated to keep getting better, learn and grow. 
+**Anas Ali Shaikh:**
+
+Anas Ali Shaikh is currently a student at California State University East Bay pursuing a degree of BS in Computer Science. He has learned programming in several different languages such as C++, python, mips, etc and can deal with most complex programs and improve them. He is motivated to keep getting better, learn and grow. 
 
 ![Picture3](https://user-images.githubusercontent.com/78567580/115966965-658f0700-a549-11eb-9c48-c1095b9ecc12.png)
 
- 
+ ------------------
 
-Sandeep Singh Brar:
-	Sandeep is currently working on his degree of bachelors in computer science. He has an associates in maths and wanted to complete his degree so he can work at facebook as an engineer.
- 
+**Sandeep Singh Brar:**
 
+Sandeep is currently working on his degree of bachelors in computer science. He has an associates in maths and wanted to complete his degree so he can work at facebook as an engineer.
+
+![Picture4](https://user-images.githubusercontent.com/78567580/115966990-87888980-a549-11eb-8adf-372475636cb5.png)
+ 
 -------------------------------------------------------------------------------------------------------------------------
 
-F. Slogan - Serving people in a better way.
+F. Slogan - **Serving people in a better way.**
