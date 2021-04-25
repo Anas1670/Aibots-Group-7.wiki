@@ -5,7 +5,7 @@
 * Everyone’s perspective will be respected. If there are differences in opinions, then focus on the idea and not the person.
 
 **2.** Transparency
-The whole form is to be as transparent with our Ai technology with the public and acknowledge them if any misunderstanding has happened with the product. Most important, what they see of the Ai technology is how it should perform if it looks like safe Ai. You are sure that this product is safe because it has gone through a series of tests. What you are is what we have manufactured.
+* The whole form is to be as transparent with our Ai technology with the public and acknowledge them if any misunderstanding has happened with the product. Most important, what they see of the Ai technology is how it should perform if it looks like safe Ai. You are sure that this product is safe because it has gone through a series of tests. What you are is what we have manufactured.
 
 **3.** Privacy
 * We will put our privacy principle to the development of our Ai bot/technology. We will not put the privacy of others and give the opportunity for notice and consent, have safeguards, and most important provide control over the use of data.
