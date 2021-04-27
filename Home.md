@@ -3,3 +3,5 @@ Welcome to the Aibots-Group-7 wiki!
 This wiki page includes:
 
 [Item 1 - Business Plan](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-1:-Business-Plan)
+
+[Item 2 - Cultural Policy](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-2:-Cultural-Policy)
