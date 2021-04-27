@@ -16,13 +16,13 @@
 
 **C**. External opportunities that exist 
 
-One thing to keep in mind with our drone is that it just doesn't make people's lives easier but makes them to be more convenient and faster. This is because by being able to have a drone in the companies that are needed it will have its benefits because this drone is not just an everyday drone, a drone will make the accessibility to other items be better for others.
+> One thing to keep in mind with our drone is that it just doesn't make people's lives easier but makes them to be more convenient and faster. This is because by being able to have a drone in the companies that are needed it will have its benefits because this drone is not just an everyday drone, a drone will make the accessibility to other items be better for others.
 
 
 
 **Funders**
 
-Some funding opportunities that could happen to start this business or project could be said that one of them is a government grant for a small business or a business starting. For example SBA provides limited grants for eligible organizations. The only thing that would have to be done here is to work with them and talk if we are eligible to receive a grant to make this project work or business.(https://www.sba.gov/funding-programs/grants). Another way that could be possible would be to find a private investor that could help to start our business to get production going. For this to happen we would need to have a strong approach on how business would happen and how our number would look with the future and how long it would take us to make the money back if the investor was to join our business. This goes for banks too, banks are another option that can be funders for our business.
+> Some funding opportunities that could happen to start this business or project could be said that one of them is a government grant for a small business or a business starting. For example SBA provides limited grants for eligible organizations. The only thing that would have to be done here is to work with them and talk if we are eligible to receive a grant to make this project work or business.(https://www.sba.gov/funding-programs/grants). Another way that could be possible would be to find a private investor that could help to start our business to get production going. For this to happen we would need to have a strong approach on how business would happen and how our number would look with the future and how long it would take us to make the money back if the investor was to join our business. This goes for banks too, banks are another option that can be funders for our business.
 
 
 -------------------------------------------------------------------------------------------------------------------
