@@ -49,4 +49,16 @@ B. Priorities
 
 Our first test and more important would be to test the drone in every type of weather condition and also terrain because our drone would be able to withstand what mother nature throws at it. 
 
-We will be doing this by testing the drone in a rainy condition at the max setting to see if damage or failure happens during this test which is the most important because the electric components are in the drone. And would be the same for other types of weather. But we will also test the durability of our drone to be able to hold through damage and attacks 
+We will be doing this by testing the drone in a rainy condition at the max setting to see if damage or failure happens during this test which is the most important because the electric components are in the drone. And would be the same for other types of weather. But we will also test the durability of our drone to be able to hold through damage and attacks.
+
+--------
+
+**Shortcuts:**
+
+[Home](https://github.com/Anas1670/Aibots-Group-7/wiki)
+
+[Item 1: Business Plan](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-1:-Business-Plan)
+
+[Item 2: Cultural Policy](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-2:-Cultural-Policy)
+
+[Item 3: Ethics Policy](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-3:-Ethics-Policy)
