@@ -45,3 +45,14 @@ Pichai Sundararajan, Sundar Pichai is the chief executive officer (CEO) of Alpha
 
 
 We chose these tech leaders because they are the ones who made and expanded the companies that they started and worked in. They made them the best tech companies in the world. They have knowledge on how to work with the technology and be able to advertise to make the project up running for the public. These individuals are innovators and understand all there is to know about successful tech businesses. 
+
+----
+
+**Shortcuts:**
+
+[Item 1: Business Plan](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-1:-Business-Plan)
+
+[Item 2: Cultural Policy](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-2:-Cultural-Policy)
+
+[Item 4: Experimentation & Priorities](https://github.com/Anas1670/Aibots-Group-7/wiki/Item-4:-Experimentation-&-Priorities)
+
