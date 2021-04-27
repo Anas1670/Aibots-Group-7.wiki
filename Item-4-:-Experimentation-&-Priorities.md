@@ -36,7 +36,8 @@ Building the prototype  drone
 14.  Software Configuration 
 15.  Final Test
  
-Item 4: Part B
+**Item 4: Part B**
+
 Hypothesis: Can the drone withstand in all weather conditions? 
 
 Our first test and more important would be to test the drone in every type of weather condition and also terrain because our drone would be able to withstand what mother nature throws at it. 
