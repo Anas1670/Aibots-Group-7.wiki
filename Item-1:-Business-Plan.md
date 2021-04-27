@@ -113,7 +113,7 @@ Big picture: Have a working full-size drone tested in all imaginable weather con
 ------
 
 
-F. Slogan - **Serving people in a better way**.
+**F.** Slogan - **Serving people in a better way**.
 
 -----------------
 
